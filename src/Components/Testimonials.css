@@ -1,0 +1,150 @@
+.testimonials-section {
+  padding: 120px 8%;
+  background: #070b14;
+  color: #fff;
+}
+
+.testimonials-header {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+  margin-bottom: 70px;
+}
+
+.testimonials-header .section-tag {
+  display: inline-block;
+
+  padding: 8px 18px;
+
+  border-radius: 50px;
+
+  background: rgba(6, 182, 212, 0.1);
+
+  border: 1px solid rgba(6, 182, 212, 0.3);
+
+  color: #06b6d4;
+
+  font-size: 0.85rem;
+  font-weight: 600;
+
+  margin-bottom: 20px;
+}
+
+.testimonials-header h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.testimonials-header h2 span {
+  color: #06b6d4;
+}
+
+.testimonials-header p {
+  color: #94a3b8;
+  line-height: 1.8;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.testimonial-card {
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+  backdrop-filter: blur(12px);
+
+  transition: all 0.4s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-10px);
+
+  border-color: #06b6d4;
+
+  box-shadow: 0 20px 40px rgba(6, 182, 212, 0.15);
+}
+
+.quote-icon {
+  font-size: 3rem;
+  color: #06b6d4;
+
+  margin-bottom: 15px;
+}
+
+.review {
+  color: #cbd5e1;
+
+  line-height: 1.8;
+
+  margin-bottom: 25px;
+}
+
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.avatar {
+  width: 55px;
+  height: 55px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #06b6d4
+  );
+
+  color: white;
+
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.testimonial-user h4 {
+  margin-bottom: 4px;
+  font-size: 1rem;
+}
+
+.testimonial-user span {
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .testimonials-section {
+    padding: 80px 5%;
+  }
+
+  .testimonials-header h2 {
+    font-size: 2.2rem;
+  }
+
+  .testimonial-card {
+    padding: 25px;
+  }
+}

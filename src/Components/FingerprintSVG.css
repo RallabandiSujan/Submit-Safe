@@ -1,0 +1,23 @@
+.fingerprint-svg {
+  width: 560px;
+  height: 560px;
+}
+
+.fp-line {
+  fill: none;
+
+  stroke: #00e5ff;
+
+  stroke-width: 3;
+
+  stroke-linecap: round;
+  stroke-linejoin: round;
+
+  opacity: 1;
+
+
+  filter:
+    drop-shadow(0 0 8px #00e5ff)
+    drop-shadow(0 0 20px #3b82f6)
+    drop-shadow(0 0 35px #8b5cf6);
+}

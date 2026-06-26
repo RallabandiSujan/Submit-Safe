@@ -1,0 +1,215 @@
+/* =========================
+   PREMIUM FLOATING NAVBAR
+========================= */
+
+.navbar {
+  position: fixed;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 96%;
+  max-width: 1600px;
+
+  z-index: 1000;
+}
+
+.navbar-container {
+  height: 80px;
+
+  display:grid;
+  /* FIXED: Changed from 'auto 1fr auto' to lock space definitions */
+  grid-template-columns: max-content 1fr max-content; 
+
+  align-items: center;
+
+  padding: 0 32px;
+
+  border-radius: 999px;
+
+  background: rgba(10, 20, 45, 0.85);
+
+   backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px); /* Added Safari support */
+
+  border: 1px solid rgba(37, 99, 235, 0.25);
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img-full {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.logo-text {
+  color: white;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+/* =========================
+   NAV LINKS
+========================= */
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 48px;
+}
+
+.nav-links a {
+  color: #aeb7ca;
+  text-decoration: none;
+
+  font-size: 1.05rem;
+  font-weight: 500;
+
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-direction: row;
+  flex-wrap: nowrap; /* FIXED: Ensures buttons never break line wrap */
+  gap: 18px;
+  min-width: max-content; /* FIXED: Prevents squishing */
+}
+
+/* =========================
+   THEME BUTTON
+========================= */
+
+.theme-btn {
+  width: 52px;
+  height: 52px;
+
+  border: none;
+  border-radius: 50%;
+
+  display:flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+
+  color: white;
+  font-size: 1.4rem;
+  position: static;
+  cursor: pointer;
+  transform: none;
+  transition: all 0.35s ease;
+}
+
+.theme-btn:hover {
+  transform: rotate(45deg);
+
+  background: rgba(37, 99, 235, 0.2);
+
+  box-shadow: 0 0 20px rgba(37, 99, 235, 0.35);
+}
+
+/* =========================
+   BOOK DEMO BUTTON
+========================= */
+
+.demo-btn {
+  width: 170px;
+  height: 52px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+  );
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 700;
+
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.35s ease;
+  justify-content: center;
+}
+
+.demo-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 12px 30px rgba(243, 243, 243, 0.4);
+}
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 1200px) {
+  .nav-links {
+    gap: 22px;
+  }
+
+  .logo-text {
+    font-size: 1.5rem;
+  }
+
+  .demo-btn {
+    width: 150px;
+  }
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+  .navbar {
+    width: 98%;
+  }
+
+  .navbar-container {
+    display: flex;
+    flex-direction: column;
+
+    height: auto;
+
+    padding: 16px;
+
+    gap: 16px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .nav-actions {
+    width: 100%;
+    justify-content: center;
+  }
+}
